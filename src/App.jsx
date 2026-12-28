@@ -40,7 +40,7 @@ function App() {
 				>
 					<img
 						className="nav-logo"
-						src="/f16-logo.svg"
+						src="/F16media.jpg"
 						alt="F16 Media"
 					/>
 				</a>
@@ -208,7 +208,7 @@ function App() {
 				<div>
 					<img
 						className="footer-logo"
-						src="/f16-logo.svg"
+						src="/F16media.jpg"
 						alt="F16 Media"
 					/>
 					<p>Taking Off Your Business Like an F16.</p>
